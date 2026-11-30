@@ -49,7 +49,7 @@ cm = confusion_matrix(y_test, y_pred)
 
 print("Test Accuracy:", accuracy)
 print("Confusion Matrix:")
-print(cm)
+# print(cm)
 
 import joblib
 import os
